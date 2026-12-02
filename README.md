@@ -14,7 +14,7 @@
 
 - 🔭 **Role:** Strong Junior Web Developer
 - 🛠️ **Core Focus:** Full-stack web applications, B2B/e-commerce platforms, and custom Telegram bot ecosystems
-- 🌍 **Languages:** Russian, Uzbek, English (CEFR C1/C2 track)
+- 🌍 **Languages:** Russian, Uzbek, English
 - 🤝 **Open to:** Junior/Strong Junior Web Developer roles, freelance web & bot development projects
 
 ---
