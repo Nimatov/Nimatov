@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0ea5e9&height=200&section=header&text=Anur%20Nematov&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Strong%20Junior%20Web%20Developer%20%7C%20Web%20Apps%20%26%20Telegram%20Bots&descAlignY=60&descSize=16" width="100%" />
+  <img src="./banner.png" alt="Anur Nematov — Strong Junior Web Developer" width="100%" />
 </div>
 
 <p align="center">
