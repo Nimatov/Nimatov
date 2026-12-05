@@ -50,13 +50,17 @@
 
 ---
 
-### ⏱️ Live Coding Activity (VS Code)
+### 📊 GitHub Analytics
 
-<!--START_SECTION:waka-->
-```text
-From: 28 November 2026 - To: 05 December 2026
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Nimatov&theme=tokyonight" width="100%" />
+</p>
 
-PHP          14 hrs 20 mins  ████████████░░░░░░░░░░░░░   48.10 %
-JavaScript    7 hrs 45 mins  ██████░░░░░░░░░░░░░░░░░░░   26.05 %
-Python        5 hrs 10 mins  ████░░░░░░░░░░░░░░░░░░░░░   17.35 %
-HTML/Blade    2 hrs 32 mins  ██░░░░░░░░░░░░░░░░░░░░░░░   08.50 %
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Nimatov&theme=tokyonight" width="48%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Nimatov&theme=tokyonight" width="48%" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Nimatov&theme=tokyonight&hide_border=true&background=0D1117" />
+</p>
