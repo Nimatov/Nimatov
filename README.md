@@ -50,17 +50,21 @@
 
 ---
 
-### 📊 GitHub Analytics
+### 🏙️ 3D Contribution Skyline
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Nimatov&theme=tokyonight" width="100%" />
-</p>
+<div align="center">
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D Contribution Skyline" />
+</div>
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Nimatov&theme=tokyonight" width="48%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Nimatov&theme=tokyonight" width="48%" />
-</p>
+---
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Nimatov&theme=tokyonight&hide_border=true&background=0D1117" />
-</p>
+### ⏱️ Live Coding Activity (VS Code)
+
+<!--START_SECTION:waka-->
+```text
+From: 28 November 2026 - To: 05 December 2026
+
+PHP          14 hrs 20 mins  ████████████░░░░░░░░░░░░░   48.10 %
+JavaScript    7 hrs 45 mins  ██████░░░░░░░░░░░░░░░░░░░   26.05 %
+Python        5 hrs 10 mins  ████░░░░░░░░░░░░░░░░░░░░░   17.35 %
+HTML/Blade    2 hrs 32 mins  ██░░░░░░░░░░░░░░░░░░░░░░░   08.50 %
